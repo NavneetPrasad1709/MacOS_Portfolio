@@ -1,0 +1,9 @@
+{
+    "buildOptions": {
+        "baseUrl" : ".",
+        "paths" : {
+            "#*" : ["src/*"]
+        },
+    },
+    "include": ["src"]
+}
